@@ -1,6 +1,6 @@
 // Every phrase in the app: [English, Italian, Arabic]
 const WORDS={
-app:['Mishkat','Mishkat','مشكاة'],about:['A mishkat is the niche that holds a lamp, from the Verse of Light (Quran 24:35).','Una mishkat è la nicchia che custodisce una lampada, dal Versetto della Luce (Corano 24:35).','المشكاة هي الكوّة التي يوضع فيها المصباح، من آية النور (24:35).'],
+app:['Ishraq','Ishraq','إشراق'],about:['Ishraq is the light that spreads after sunrise (Quran 38:18).','Ishraq è la luce che si diffonde dopo l’alba (Corano 38:18).','الإشراق هو انتشار الضوء بعد شروق الشمس (سورة ص 38:18).'],
 today:['Today','Oggi','اليوم'],quran:['Quran','Corano','القرآن'],dhikr:['Dhikr','Dhikr','الذكر'],qibla:['Qibla','Qibla','القبلة'],options:['Options','Opzioni','الإعدادات'],
 fajr:['Fajr','Fajr','الفجر'],sunrise:['Sunrise','Alba','الشروق'],dhuhr:['Dhuhr','Dhuhr','الظهر'],jumua:["Jumu'ah","Jumu'ah",'الجمعة'],asr:['Asr','Asr','العصر'],maghrib:['Maghrib','Maghrib','المغرب'],isha:['Isha','Isha','العشاء'],
 nextIn:['at {t}, in {c}','alle {t}, tra {c}','في {t}، بعد {c}'],

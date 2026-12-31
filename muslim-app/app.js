@@ -212,7 +212,7 @@ function options(){
  <div><h2>${t('language')}</h2>${seg('lang',[['en','English'],['it','Italiano'],['ar','العربية']],S.lang)}<p class="lab">${t('size')}</p>${seg('size',[0,1,2].map(i=>[i,t('s'+i)]),S.size)}<p class="lab">${t('clock')}</p>${seg('h24',[[true,num(24)+' h'],[false,num(12)+' h']],S.h24)}</div>
  <div><label for="method">${t('method')}</label><select id="method"><option value="auto">${t('auto')}: ${METHODS[BY_COUNTRY[S.city[1]]||'MuslimWorldLeague']}</option>${Object.entries(METHODS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select><p class="note">${t('methodNote')}</p><p class="lab">${t('madhab')}</p>${seg('madhab',[['shafi',t('shafi')],['hanafi',t('hanafi')]],S.madhab)}</div>
  <div><h2>${t('adjust')}</h2>${ALL.map(k=>stepper(k,t(k),S.adj[k]||0)).join('')}${stepper('hij',t('hijri'),S.hij)}<p class="note">${hijText(islDay())}</p></div>
- <div><h2>${t('app')}</h2><p><a href="#surah-24-35">${t('about')}</a></p><h2>${t('sources')}</h2><p class="note">${t('src')}</p><p class="note">${t('kept')}</p></div></div></section>`;
+ <div><h2>${t('app')}</h2><p><a href="#surah-38-18">${t('about')}</a></p><h2>${t('sources')}</h2><p class="note">${t('src')}</p><p class="note">${t('kept')}</p></div></div></section>`;
  $('#method').value=S.method;$('#method').onchange=e=>{S.method=e.target.value;save()};
  $('#city').oninput=async e=>{const q=plain(e.target.value);if(!q){$('#found').innerHTML='';return}let C;try{C=await data('cities')}catch{return toast(t('loadFail'))}
   const box=$('#found');if(!box||plain($('#city').value)!==q)return;

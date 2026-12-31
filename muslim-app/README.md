@@ -1,4 +1,4 @@
-# Mishkat (مشكاة)
+# Ishraq (إشراق)
 
 Prayer times, Quran, adhkar, tasbih and Qibla in English, Italian and Arabic. Plain HTML, CSS and JavaScript with no build step; it installs on a phone and works offline.
 
